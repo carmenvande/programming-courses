@@ -1,0 +1,21 @@
+
+<h1>Courses#index</h1>
+
+<table>
+	<tr>
+		<th>Title</th>
+		<th>Description</th>
+	</tr>
+
+<% @courses.each do |course| %>
+	<tr class<%= cycle('even','odd') %>>
+		<td><%= course["title"] %></td>
+		<td><%= course["description"] %></td>
+	</tr>
+<% end %>
+
+</table>
+
+
+<p> test app Find me in app/views/courses/index.html.erb</p>
+

@@ -1,0 +1,29 @@
+<h1>Assignment - RecipeFinder</h1>
+
+<h2>Searching for <%= @search_term %></h2>
+
+<p>Powered By Food2Fork.com</p>
+
+<% if @recipes.count == 0 %> 
+	<p>No recipes found with relevant information... Sorry</p>
+<% else %>
+	<table border="1">
+		<tr>
+			<th>Image</th>
+			<th>Title</th>
+			<th>Rank</th>
+		</tr>
+
+		<% @recipes.each do |srecipe| %>
+	 		<tr class<%= cycle('even','odd') %>>
+	 		<td><%= link_to( image_tag(srecipe["image_url"], height: '100', width: '100') , srecipe['source_url']) %></td>
+            <td><%= link_to(sanitize(srecipe["title"]), sanitize(srecipe['source_url'])) %></td>
+			<td><%= srecipe["social_rank"] %></td>			
+			</tr>
+		<% end %>
+	</table>
+<% end %>
+
+<p>Find me in app/views/assignment/recipe.html.erb</p>
+
+

@@ -1,0 +1,34 @@
+<h1>Assignment - Recipe</h1>
+<h2>Searching for <%= @search_term %></h2>
+<table>
+	<tr>
+		<th>Title</th>
+		<th>Description</th>
+
+			<th>Image</th>
+			<th>publisher</td>
+			<th>f2f_url</td>
+			<th>title</td>
+			<th>source_url</td>
+			<th>recipe_id</td>
+			<th>social_rank</td>
+			<th>publisher_url</td>
+	</tr>
+	<% @recipes.each do |course| %>
+			<tr class<%= cycle('even','odd') %>>
+			<td><%= image_tag(course["image_url"], :size => "50x50")%></td>
+			<td><%= course["publisher"] %></td>
+			<td><%= course["f2f_url"] %></td>
+			<td><%= course["title"] %></td>
+			<td><%= course["source_url"] %></td>
+			<td><%= course["recipe_id"] %></td>
+			<td><%= course["social_rank"] %></td>
+			<td><%= course["publisher_url"] %></td>
+		</tr>
+	<% end %>
+
+</table>
+
+<p>Find me in app/views/assignment/recipe.html.erb</p>
+
+
