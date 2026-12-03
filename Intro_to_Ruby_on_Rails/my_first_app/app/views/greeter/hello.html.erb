@@ -1,0 +1,8 @@
+<h1>Greetings, <%= @name %></h1>
+<p>The time is now <%= formatted_time(@time) %></p>
+
+<p>This page has been viewed <%= @times_displayed %> times.</p>
+<p>Find me in app/views/greeter/hello.html.erb</p>
+
+<p><%= link_to "Google", "http://www.google.com" %></p>
+<p><%= link_to "Goodbye", greeter_goodbye_path %></p>

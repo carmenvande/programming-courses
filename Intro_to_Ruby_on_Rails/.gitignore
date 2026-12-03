@@ -1,0 +1,8 @@
+# Rails generated artifacts
+*.log
+log/*
+tmp/*
+**/log/*
+**/tmp/*
+!**/.keep
+.DS_Store
