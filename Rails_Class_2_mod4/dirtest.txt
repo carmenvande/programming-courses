@@ -1,0 +1,3 @@
+app	config.ru    Gemfile	   log		       Rakefile     tmp
+bin	db	     Gemfile.lock  public	       README.rdoc  vendor
+config	dirtest.txt  lib	   Rails_Class_2_mod4  test
